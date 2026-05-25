@@ -1,17 +1,17 @@
-import type { ReactNode } from "react";
-import clsx from "clsx";
 import React from "react";
+import clsx from "clsx";
 
 const variants = {
-  primary: "bg-indigo-600 text-white hover:bg-indigo-700",
-  secondary: "bg-white text-gray-800 border border-gray-300 hover:bg-gray-50",
+  primary: "bg-indigo-600 text-white outline-indigo-600",
+  secondary:
+    "bg-white text-gray-800 outline-2 outline-gray-300 hover:outline-4",
   ghost: "text-gray-700 hover:bg-gray-100",
 };
 
 const sizes = {
   sm: "px-3 py-1.5 text-sm rounded-md",
   md: "px-4 py-2 text-sm rounded-lg",
-  lg: "px-5 py-2.5 text-base rounded-lg",
+  lg: "text-base",
 };
 
 type GnomeButtonProps = React.ComponentPropsWithoutRef<"button"> & {
@@ -30,7 +30,7 @@ export const GnomeButton = ({
     <button
       {...props}
       className={clsx(
-        "inline-flex items-center justify-center font-medium transition-colors focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50",
+        "transition-outline flex w-fit min-w-16 cursor-pointer items-center justify-center gap-[0.4em] rounded-full px-8 py-[0.6rem] font-semibold whitespace-nowrap outline-0 duration-200 ease-[cubic-bezier(.17,.89,.32,1.28)] hover:outline-2",
         variants[variant],
         sizes[size],
         className,
