@@ -1,0 +1,22 @@
+name: "ui-library"
+
+services:
+  frontend:
+    build:
+      context: ../
+      dockerfile: Containerfile
+      target: development
+    ports:
+      - "6006:6006"
+    env_file:
+      - ../.env.local
+    volumes:
+      - ../:/app:z
+      - /app/node_modules
+      - vscode:/root/.vscode-server/extensions
+      - next:/app/.next
+    restart: unless-stopped
+
+volumes:
+  vscode:
+  next:
