@@ -1,8 +1,8 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import GnomeButton from "./gnome-button";
+import { GnomeButton } from "./gnome-button";
 
 const meta: Meta<typeof GnomeButton> = {
-  title: "components/button",
+  title: "'Components/Button'",
   component: GnomeButton,
   tags: ["autodocs"],
   argTypes: {

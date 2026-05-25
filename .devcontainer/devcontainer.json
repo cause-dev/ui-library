@@ -15,7 +15,8 @@
                 "bradlc.vscode-tailwindcss",
                 "dsznajder.es7-react-js-snippets",
                 "formulahendry.auto-rename-tag",
-                "mikestead.dotenv"
+                "storybookjs.storybook-vscode",
+                "vitest.explorer"
             ],
             "settings": {
                 "[typescript]": {
@@ -69,7 +70,7 @@
     ],
     "portsAttributes": {
         "6006": {
-            "label": "Next.js",
+            "label": "Storybook",
             "onAutoForward": "openBrowser"
         }
     },

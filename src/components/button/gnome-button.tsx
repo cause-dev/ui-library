@@ -14,27 +14,21 @@ const sizes = {
   lg: "px-5 py-2.5 text-base rounded-lg",
 };
 
-type GnomeButtonProps = {
-  children: ReactNode;
+type GnomeButtonProps = React.ComponentPropsWithoutRef<"button"> & {
   variant?: keyof typeof variants;
   size?: keyof typeof sizes;
-  disabled?: boolean;
-  className?: string;
-  onClick?: React.MouseEventHandler<HTMLButtonElement>;
 };
 
-const GnomeButton = ({
+export const GnomeButton = ({
   children,
   variant = "primary",
   size = "md",
-  disabled,
   className,
-  onClick,
+  ...props
 }: GnomeButtonProps) => {
   return (
     <button
-      onClick={onClick}
-      disabled={disabled}
+      {...props}
       className={clsx(
         "inline-flex items-center justify-center font-medium transition-colors focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50",
         variants[variant],
@@ -46,5 +40,3 @@ const GnomeButton = ({
     </button>
   );
 };
-
-export default GnomeButton;

@@ -34,8 +34,10 @@ build
 
 coverage
 .nyc*output
-*.test.js
-\_.spec.js
+*.test.ts
+_.test.tsx
+_.spec.ts
+\*.spec.tsx
 test/
 tests/
 **tests**/
